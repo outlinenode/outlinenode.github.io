@@ -312,24 +312,29 @@ A4：合理配置带宽和流量监控，定期分析使用数据，必要时升
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess TLS 与 WebSocket 组合有哪些优势？</h5></div>
-    <div class="panel-body">
-        TLS + WebSocket 可将 VMess 流量伪装为 HTTPS，隐藏真实通信特征。结合策略组使用，可增强抗封锁能力，提高节点稳定性和访问速度，特别适合视频和游戏场景。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Shadowrocket 节点测速功能如何优化连接？</h5></div>
     <div class="panel-body">
         Shadowrocket 定期测速节点延迟和丢包率，并结合策略组自动切换到最佳节点。保证网页、视频和游戏流量通过最优路径，提高访问速度和连接稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 的 Proxy Group 能实现哪些策略？</h5></div>
+    <div class="panel-heading"><h5>Clash 的 Rule Provider 有什么作用？</h5></div>
     <div class="panel-body">
-        Proxy Group 可以定义多种策略，如按延迟选择、随机、轮询或手动选择节点。结合分流规则，可实现针对不同网站或应用的智能代理，提高网络体验。<hr />    </div>
+        Rule Provider 是 Clash 的规则分发机制。用户可以订阅不同的规则集，比如广告拦截、社交媒体、流媒体等，实现按需加载。它让配置文件更加简洁、动态更新，并支持多源规则管理。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 节点和 V2Ray 节点可以混合使用吗？</h5></div>
+    <div class="panel-body">
+        可以，但要使用支持多协议的客户端，如 Clash、Sing-box、Mihomo 等。这类客户端能在同一配置文件中加载不同协议的节点，通过规则分流让 SSR 与 V2Ray 同时工作。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Netch 的规则代理与全局代理如何选择？</h5></div>
     <div class="panel-body">
         全局代理会将所有流量通过节点转发，而规则代理只针对指定 IP、端口或应用。用户可根据需求选择，以优化带宽利用和流量分流，确保不同应用的最佳体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 的 Proxy Group 能实现哪些策略？</h5></div>
+    <div class="panel-body">
+        Proxy Group 可以定义多种策略，如按延迟选择、随机、轮询或手动选择节点。结合分流规则，可实现针对不同网站或应用的智能代理，提高网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Trojan-Go 的端口不可达怎么办？</h5></div>
@@ -342,9 +347,9 @@ A4：合理配置带宽和流量监控，定期分析使用数据，必要时升
         TUN 模式拦截系统 IP 层的所有流量，实现全局代理效果。相比 SOCKS5 只作用于特定应用，TUN 可覆盖游戏、视频和浏览器流量，保证全系统科学上网体验稳定顺畅。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 的 Rule Provider 有什么作用？</h5></div>
+    <div class="panel-heading"><h5>PassWall2 如何通过策略组提升科学上网体验？</h5></div>
     <div class="panel-body">
-        Rule Provider 是 Clash 的规则分发机制。用户可以订阅不同的规则集，比如广告拦截、社交媒体、流媒体等，实现按需加载。它让配置文件更加简洁、动态更新，并支持多源规则管理。<hr />    </div>
+        PassWall2 结合策略组和延迟检测功能，可自动选择最优节点处理网页、视频和游戏流量。无需手动切换，保证访问速度、稳定性和整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>QuantumultX 的分流规则支持哪些条件？</h5></div>
@@ -352,14 +357,9 @@ A4：合理配置带宽和流量监控，定期分析使用数据，必要时升
         支持按域名、IP 地址、端口、请求路径、协议类型或关键词进行分流。结合策略组，可实现广告屏蔽、视频加速、游戏优化等多种自定义网络策略。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 节点和 V2Ray 节点可以混合使用吗？</h5></div>
+    <div class="panel-heading"><h5>VMess TLS 与 WebSocket 组合有哪些优势？</h5></div>
     <div class="panel-body">
-        可以，但要使用支持多协议的客户端，如 Clash、Sing-box、Mihomo 等。这类客户端能在同一配置文件中加载不同协议的节点，通过规则分流让 SSR 与 V2Ray 同时工作。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 如何通过策略组提升科学上网体验？</h5></div>
-    <div class="panel-body">
-        PassWall2 结合策略组和延迟检测功能，可自动选择最优节点处理网页、视频和游戏流量。无需手动切换，保证访问速度、稳定性和整体网络体验。    </div>
+        TLS + WebSocket 可将 VMess 流量伪装为 HTTPS，隐藏真实通信特征。结合策略组使用，可增强抗封锁能力，提高节点稳定性和访问速度，特别适合视频和游戏场景。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -407,16 +407,16 @@ A4：合理配置带宽和流量监控，定期分析使用数据，必要时升
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-19.htm" title="11月19日→21.5M/S|2026年最新免费节点Outline Node订阅链接地址">11月19日→21.5M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-7.htm" title="11月7日→21.7M/S|2025年最新免费节点Outline Node订阅链接地址">11月7日→21.7M/S|2025年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-subscribe-node.htm" title="10月14日→21.7M/S|2025年最新免费节点Outline Node订阅链接地址">10月14日→21.7M/S|2025年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-3.htm" title="11月3日→20.6M/S|2025年最新免费节点Outline Node订阅链接地址">11月3日→20.6M/S|2025年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-28-free-subscribe-node.htm" title="10月28日→21.5M/S|2025年最新免费节点Outline Node订阅链接地址">10月28日→21.5M/S|2025年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-node-subscribe.htm" title="11月26日→21M/S|2026年最新免费节点Outline Node订阅链接地址">11月26日→21M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-9.htm" title="12月9日→18.8M/S|2026年最新免费节点Outline Node订阅链接地址">12月9日→18.8M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-free-node-subscribe.htm" title="12月8日→19.8M/S|2026年最新免费节点Outline Node订阅链接地址">12月8日→19.8M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-2-node-share.htm" title="12月2日→19.1M/S|2026年最新免费节点Outline Node订阅链接地址">12月2日→19.1M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-18-free-subscribe-node.htm" title="11月18日→18.1M/S|2026年最新免费节点Outline Node订阅链接地址">11月18日→18.1M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-10-13.htm" title="10月13日→19.3M/S|2025年最新免费节点Outline Node订阅链接地址">10月13日→19.3M/S|2025年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-27.htm" title="11月27日→23M/S|2026年最新免费节点Outline Node订阅链接地址">11月27日→23M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-subscribe-node.htm" title="11月8日→21.7M/S|2026年最新免费节点Outline Node订阅链接地址">11月8日→21.7M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-17.htm" title="11月17日→18.6M/S|2026年最新免费节点Outline Node订阅链接地址">11月17日→18.6M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-5.htm" title="12月5日→21.1M/S|2026年最新免费节点Outline Node订阅链接地址">12月5日→21.1M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-node-share.htm" title="11月20日→19.1M/S|2026年最新免费节点Outline Node订阅链接地址">11月20日→19.1M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-21.htm" title="11月21日→19.2M/S|2026年最新免费节点Outline Node订阅链接地址">11月21日→19.2M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-node-subscribe.htm" title="11月26日→21M/S|2026年最新免费节点Outline Node订阅链接地址">11月26日→21M/S|2026年最新免费节点Outline Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-4-free-node-subscribe.htm" title="11月4日→20.3M/S|2025年最新免费节点Outline Node订阅链接地址">11月4日→20.3M/S|2025年最新免费节点Outline Node订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -428,13 +428,10 @@ A4：合理配置带宽和流量监控，定期分析使用数据，必要时升
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">2</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">9</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
-            </li>
-                        <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
